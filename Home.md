@@ -17,6 +17,6 @@ Welcome to the study wiki!
 # 문서링크
  [Test] (https://github.com/SeongMinGu/study)
 
- [미생성 문서] (https://github.com/SeongMinGu/wiki/미생성)
+ [미생성 문서] (https://github.com/SeongMinGu/study/wiki/미생성)
 
  [[미생성 문서2]]
